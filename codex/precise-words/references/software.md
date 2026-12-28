@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Guard clause | An early return that handles an invalid case first. | Clean up this code | Replace the nested ifs with guard clauses at the top of the function. |
 | Pure function | Returns the same output for the same input and has no side effects. | Make it testable | Extract the pricing math into pure functions. Keep database calls in the caller. |
-| Single responsibility | Each module has one reason to change. | This file is a mess | Split this class by single responsibility. List each new module and its one job before writing code. |
+| Single responsibility | Each piece of code does one job. | This file is a mess | Split this class by single responsibility. List each new module and its one job before writing code. |
 | Dependency injection | Code receives its dependencies from outside instead of creating them. | Make it more flexible | Use dependency injection for the email client so tests can pass in a fake. |
 | Characterization test | A test that pins down current behavior, quirks included, before the code is changed. A snapshot test is a common way to do it. | Refactor without breaking it | Write characterization tests for the current behavior first. Refactor only while they pass. |
 

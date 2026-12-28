@@ -26,7 +26,7 @@
 | --- | --- | --- | --- |
 | Context engineering | Deciding what information the model sees at each step. | Give it all the information | Do a context engineering review: list everything in the window, its token count and whether the next step needs it. |
 | Compaction | Summarizing a long session and continuing from the summary. | It forgets things in long sessions | Add compaction at 80% of the window: keep decisions, open bugs and file paths; drop raw tool output. |
-| Just in time retrieval | The agent holds references and loads the content only when needed. | Don't load everything | Use just in time retrieval: pass file paths and let the agent open a file when a step requires it. |
+| Just in time retrieval | The agent keeps a list of where things are and loads each one only when needed. | Don't load everything | Use just in time retrieval: pass file paths and let the agent open a file when a step requires it. |
 | Structured notes | Notes saved outside the context window and read back later. | Remember this for next time | Keep structured notes in progress.md: done, decided, blocked, next. Read them at the start of each session. |
 | Subagent | A separate agent with its own context window that returns a condensed result. | The research fills up the session | Send the log search to a subagent. Have it return only the relevant lines and their file paths. |
 
@@ -37,7 +37,7 @@
 | Stop condition | A rule that ends the run. | It runs forever | Set three stop conditions: tests pass, 20 steps taken or $2 spent. Report which one ended the run. |
 | Human approval gate | A pause before an action until a person approves it. | Check with me first | Add a human approval gate before any email, payment or deletion. Show the exact action to be taken. |
 | Plan then execute | Writing the full plan before taking any action. | It starts before it understands | Plan then execute: list the files you will change and why, wait for my approval, then edit. |
-| Verification step | Checking the result against evidence from the environment. | Make sure it worked | Add a verification step: query the database for the new record before reporting success. |
+| Verification step | Checking the result against real evidence, such as a test run or the saved file. | Make sure it worked | Add a verification step: query the database for the new record before reporting success. |
 | Shift left | Testing and reviewing earlier in the work, when a fault costs less to fix. | Stop making this mistake | Accounting found this before we did. Fix it and shift left: tell me the soonest we could have caught it, and put one check there. |
 
 ## Safety

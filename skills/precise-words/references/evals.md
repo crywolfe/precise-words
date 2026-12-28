@@ -24,7 +24,7 @@
 
 | Term | Meaning | Instead of | Try this |
 | --- | --- | --- | --- |
-| Outcome grading | Scoring the final state of the environment. | Did it finish the job? | Use outcome grading: check that the booking exists in the database. Ignore what the agent claimed. |
+| Outcome grading | Scoring the end result, such as whether the file was saved. | Did it finish the job? | Use outcome grading: check that the booking exists in the database. Ignore what the agent claimed. |
 | Trajectory evaluation | Scoring the steps and tool calls the agent took. | Look at how it got there | Run a trajectory evaluation: flag repeated calls, unneeded tools and any skipped approval. |
 | pass@k | The chance that at least one of k attempts succeeds. | Can it ever do this? | Run 10 trials per task and estimate pass@1 and pass@5. |
 | pass^k | The chance that all k attempts succeed. | Is it consistent? | Run 10 trials per task and estimate pass^3. List the tasks that fail intermittently. |

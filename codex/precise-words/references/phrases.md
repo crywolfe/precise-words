@@ -7,7 +7,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | Field | What is usually wrong | Ask for |
 | --- | --- | --- |
 | Legal drafting | One breach ends the deal with no warning. | Notice and cure period |
-| Testing and debugging | No test records what the code does today. | Snapshot test |
+| Testing and debugging | If a change broke the code, no test would catch it. | Snapshot test |
 | Writing | The reader has to hunt for what you want. | Bottom line up front |
 | Charts | The reader can't find the main result. | Takeaway title |
 | Design | Nothing on the page stands out. | Focal point |
@@ -20,8 +20,8 @@ Use this file when a request is vague and the field is unclear, or when the pers
 
 | Field | What is usually wrong | Ask for |
 | --- | --- | --- |
-| Design | The boxes are heavier than what is in them. | Hairline border |
-| Software | The main path is buried under nested checks. | Guard clause |
+| Design | The borders draw more attention than the text. | Hairline border |
+| Software | The main logic sits inside layers of if statements. | Guard clause |
 | Writing | Small errors keep distracting the reader. | Copyedit |
 | Charts | Decoration competes with the data. | Data to ink ratio |
 | Data analysis | One row holds several observations. | Tidy data |
@@ -64,7 +64,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | Writing | The words suit an expert and the reader isn't one. | Plain language |
 | Teaching | The symbols come before anything concrete. | Concreteness fading |
 | Charts | One chart carries too many lines. | Small multiples |
-| Software | The logic is tangled up with side effects. | Pure function |
+| Software | The function changes things outside itself. | Pure function |
 | Agentic AI | The steps never change, so it doesn't need an agent. | Workflow |
 | Design | Every option is visible at once. | Progressive disclosure |
 | Images | Too many colors compete. | Monochromatic |
@@ -158,7 +158,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 
 | Field | What is usually wrong | Ask for |
 | --- | --- | --- |
-| Evals | It succeeds sometimes and you need it always. | pass^k |
+| Evals | It works sometimes, and you need it to work every time. | pass^k |
 | Testing and debugging | The test fails with no change to the code. | Flaky test |
 | Software | The result depends on which step finishes first. | Race condition |
 | Agentic AI | The reply has no fixed format. | Structured output |
@@ -178,8 +178,8 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | Presentations | The audience doesn't know what you want from them. | Desired outcome |
 | Agentic AI | It reported success without checking. | Verification step |
 | Litigation | One element of the claim has no proof. | Elements chart |
-| Finance | Costs already incurred aren't in the result. | Accrual basis |
-| Marketing | Nobody else is seen to have bought it. | Social proof |
+| Finance | Bills you owe but haven't paid aren't counted. | Accrual basis |
+| Marketing | Nothing shows that other people bought it. | Social proof |
 
 ## Fix it
 
@@ -199,7 +199,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | --- | --- | --- |
 | Evals | No one has agreed on what a right answer is. | Golden dataset |
 | Data analysis | There is nothing to compare it with. | Baseline |
-| Writing | You need the argument judged before the commas. | Developmental edit |
+| Writing | You need feedback on the argument before the punctuation. | Developmental edit |
 | Testing and debugging | Nobody knows which decisions in the code are tested. | Branch coverage |
 | Legal drafting | The problems aren't tied to clauses. | Issues list |
 | Teaching | The standard isn't written down. | Rubric |
