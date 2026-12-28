@@ -42,14 +42,19 @@ Copy `codex/precise-words` into `.agents/skills` in your home folder. Then type 
 | `codex/precise-words` | The skill for Codex and ChatGPT. The reference files are the same. |
 | `evals` | 12 eval cases for the Claude skill, with the commands to run them |
 | `tests/wording_test.py` | Runs 20 tasks in Codex with a vague request and with the professional term |
+| `tests/results` | Every answer from the Codex run on GPT-6.3 Astra |
 
 ## Test results
 
-**Does the term change the answer?** I ran 20 tasks on Claude Sonnet, three times each, with a vague request and with the professional term. For 15 terms the vague request already worked. For the other five, the term changed the answer: characterization test, shift left, minimal diff, balanced problem set and retrieval practice. You can [read the answers](https://gerrywolfe.com/precise-words/#answers).
+**Does the term change the answer?** I ran 20 tasks on Claude Sonnet, three times each, with a vague request and with the professional term. For 15 terms the vague request already worked. For the other five, the term changed the answer: characterization test, shift left, minimal diff, balanced problem set and retrieval practice. You can [read Claude's answers](https://gerrywolfe.com/precise-words/#answers).
+
+I then ran the same tasks in Codex on GPT-6.3 Astra. The term changed the answer for four of those five. Shift left made no difference, because Codex already added a test when the request said only "fix this." The [Codex answers](tests/results) are here.
+
+**Does naming the clause cover everything?** I asked Claude for a termination clause that was "fairer to the party in breach," and all three answers covered a breach that can't be cured. When I named a notice and cure period, all three left that out. Codex left it out all nine times, including three requests that named both the clause and the goal. If a clause has to cover something, say so.
 
 **Does the skill do its job?** The first version passed 17 of 21 eval runs. After three fixes it passed all 21. Claude without the skill passed 11. Claude alone got the contract clause, the code fix and the bank reconciliation right every time. It lost points for things like not naming the term.
 
-These were small tests on one model. Claude wrote them, ran them with separate Claude agents and graded them. The evals have not yet been run with `claude plugin eval`. The Codex version loads without errors, and its answers have not been tested.
+These were small tests, three runs each. Claude wrote the tasks and the scoring rules. Separate Claude agents ran the Claude tests, and I ran the Codex test. The skill evals ran only on Claude Sonnet. The evals have not yet been run with `claude plugin eval`. The Codex version of the skill loads without errors, and its answers have not been tested.
 
 ## Run the wording test on Codex
 

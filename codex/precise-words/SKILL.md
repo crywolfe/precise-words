@@ -26,9 +26,11 @@ Then the result. Keep any explanation of the term to one line. Defaults you chos
 
 ## What testing showed
 
-Two small tests used 20 terms on Claude Sonnet, three runs each. They explain the advice above. They have not been repeated on OpenAI models, so treat them as a guide.
+Two small tests used 20 terms on Claude Sonnet, three runs each. The first was repeated on GPT-6.3 Astra in Codex. They explain the advice above. The second has not been repeated on an OpenAI model.
 
 **Most terms changed nothing on their own.** For 15 of 20, the vague request already got the same behavior. The five that changed the result asked for something the model would not have assumed: characterization test (tests before the refactor), shift left (a check that would have caught the fault), minimal diff (leave the rest alone), balanced problem set (an even split) and retrieval practice (hold back the answers). Give priority to terms that add a step, a limit on scope, a proportion, or something to withhold.
+
+**Codex gave four of the same five.** Shift left changed nothing there, because Codex already added a test when asked only to fix the bug. None of its nine termination clauses said what happens when a breach can't be cured, including the three requests that named both the clause and the goal.
 
 **Longer prompts were not better.** Blind judges preferred the full prompt on 8 tasks, the vague one on 9, and tied on 3.
 

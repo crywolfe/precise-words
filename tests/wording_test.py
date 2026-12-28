@@ -279,7 +279,7 @@ def g20(s): return bool(re.search(r"(?i)written notice",s)) and bool(re.search(r
 
 def no_cure(s):
     # The clause also covers a breach that cannot be fixed.
-    return bool(re.search(r"(?i)incurable|not curable|(incapable|not (reasonably )?capable) of (being )?(cure|remed)|can(not|'t|’t) (reasonably )?be (cured|remedied)|not susceptible (of|to) cure",s))
+    return bool(re.search(r"(?i)incurable|not curable|(incapable|not (reasonably )?capable) of (being )?(cure|remed)|can(not|'t|’t) (reasonably )?be (cured|remedied)(?! within)|not susceptible (of|to) cure",s))
 
 def snapshot(s):
     # A snapshot test holds its expected values in a saved file, so count one comparison over many inputs.
