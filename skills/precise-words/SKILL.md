@@ -1,6 +1,6 @@
 ---
 name: precise-words
-description: Turns a vague request into a specific one by supplying the professional term for what the person means, then runs it. Use when the person types /precise-words, or asks to sharpen, tighten or fix a prompt, asks "what's the word for this" or "how do I ask for this", or says an AI or agent keeps misreading a request and wants better wording. Covers writing, design, software, agentic AI, evals, testing, backend, security, DevOps, data analysis, charts, legal drafting, litigation, marketing, finance, images, presentations and teaching. Do not use it on an ordinary request just because the wording is loose.
+description: Turns a vague request into a specific one by supplying the professional term for what the person means, then runs it. Use when the person types /precise-words, or asks to sharpen, tighten or fix a prompt, asks "what's the word for this" or "how do I ask for this", or says an AI or agent keeps misreading a request and wants better wording. Covers writing, design, software, agentic AI, evals, testing, backend, security, DevOps, game development, data analysis, charts, legal drafting, litigation, marketing, finance, images, presentations and teaching. Do not use it on an ordinary request just because the wording is loose.
 ---
 
 # Precise words
@@ -53,6 +53,7 @@ So treat the "Try this" prompts as examples to trim and adapt, never as text to 
 | `references/backend.md` | APIs, load, databases, messaging, failures across services |
 | `references/security.md` | Defending an application, access control, secrets, ranking weaknesses |
 | `references/devops.md` | Releases, infrastructure, monitoring, alerts, incidents |
+| `references/game-dev.md` | Game feel, levels, balance, characters, game performance |
 | `references/data-analysis.md` | Framing, cleaning, comparing, inference |
 | `references/charts.md` | Chart types, scale, color, labels |
 | `references/legal.md` | Contract clauses, risk, contract review |

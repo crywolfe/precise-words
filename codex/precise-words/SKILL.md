@@ -1,6 +1,6 @@
 ---
 name: precise-words
-description: Finds the professional term for a vague request, rewrites the request around it, then does the work. Use when the person calls $precise-words, asks "what's the word for this" or "how do I ask for this", or wants a prompt sharpened. Covers writing, design, software, agentic AI, evals, testing, backend, security, DevOps, data analysis, charts, legal drafting, litigation, marketing, finance, images, presentations and teaching. Do not use it on an ordinary request just because the wording is loose.
+description: Finds the professional term for a vague request, rewrites the request around it, then does the work. Use when the person calls $precise-words, asks "what's the word for this" or "how do I ask for this", or wants a prompt sharpened. Covers writing, design, software, agentic AI, evals, testing, backend, security, DevOps, game development, data analysis, charts, legal drafting, litigation, marketing, finance, images, presentations and teaching. Do not use it on an ordinary request just because the wording is loose.
 ---
 
 # Precise words
@@ -53,6 +53,7 @@ So treat the "Try this" prompts as examples to trim and adapt, never as text to 
 | `references/backend.md` | APIs, load, databases, messaging, failures across services |
 | `references/security.md` | Defending an application, access control, secrets, ranking weaknesses |
 | `references/devops.md` | Releases, infrastructure, monitoring, alerts, incidents |
+| `references/game-dev.md` | Game feel, levels, balance, characters, game performance |
 | `references/data-analysis.md` | Framing, cleaning, comparing, inference |
 | `references/charts.md` | Chart types, scale, color, labels |
 | `references/legal.md` | Contract clauses, risk, contract review |

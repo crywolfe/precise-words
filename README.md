@@ -11,7 +11,7 @@ It names the term and rewrites the request:
 > **Term:** Minimal diff. A change that touches only the lines the fix requires.
 > **Your request, rewritten:** Fix [the bug] with a minimal diff: no renames, no reformatting, no unrelated files or lines. If you think something else needs changing, tell me instead of changing it.
 
-It covers 450 terms in 18 subjects, including writing, design, software, AI agents, evals, legal drafting, litigation, marketing and finance. You can search the same terms at [gerrywolfe.com/precise-words](https://gerrywolfe.com/precise-words/).
+It covers 475 terms in 19 subjects, including writing, design, software, AI agents, evals, legal drafting, litigation, marketing and finance. You can search the same terms at [gerrywolfe.com/precise-words](https://gerrywolfe.com/precise-words/).
 
 ## Install
 

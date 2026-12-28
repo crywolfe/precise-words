@@ -2,6 +2,20 @@
 
 Use this file when a request is vague and the field is unclear, or when the person wants to know what a phrase means in different professions.
 
+## Make it better
+
+| Field | What is usually wrong | Ask for |
+| --- | --- | --- |
+| Legal drafting | One breach ends the deal with no warning. | Notice and cure period |
+| Testing and debugging | No test records what the code does today. | Snapshot test |
+| Writing | The request is on page three. | Bottom line up front |
+| Charts | The reader can't find the main result. | Takeaway title |
+| Design | Nothing on the page stands out. | Focal point |
+| Agentic AI | The agent says it is done without checking. | Verification step |
+| Marketing | It lists features and never says what the buyer gets. | Benefit led headline |
+| Teaching | Students read it and can't recall it later. | Retrieval practice |
+| Game development | The jump fails when the player is a moment late. | Coyote time |
+
 ## Make it cleaner
 
 | Field | What is usually wrong | Ask for |
@@ -41,6 +55,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | Writing | The claims are abstract. | Concrete detail |
 | Presentations | The key figure is lost in a list. | Big number slide |
 | Marketing | The headline names the product and no benefit. | Benefit led headline |
+| Game development | Attacks connect and nothing marks the moment. | Hit stop |
 
 ## Make it simpler
 
@@ -68,6 +83,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | Agentic AI | The agent reads everything before it starts. | Just in time retrieval |
 | Writing | The point arrives three paragraphs in. | Throat clearing |
 | Presentations | No segment has a time limit. | Run of show |
+| Game development | Some frames take too long to draw. | Frame budget |
 
 ## Make it shorter
 
@@ -120,6 +136,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | Data analysis | Nobody has defined the columns. | Data dictionary |
 | Litigation | The court can't tell what you want decided. | Question presented |
 | Finance | Several causes are blended into one number. | Variance analysis |
+| Game development | Players can't tell where to go next. | Wayfinding |
 
 ## It doesn't match
 
@@ -135,6 +152,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | Finance | Two records of the same money disagree. | Reconciliation |
 | Litigation | The witness told it differently before. | Impeachment |
 | Marketing | The ad promises one thing and the page says another. | Message match |
+| Game development | The game runs at a different speed on each computer. | Delta time |
 
 ## It's different every time
 
@@ -146,6 +164,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | Agentic AI | The reply has no fixed format. | Structured output |
 | Data analysis | Each report counts something different. | Operational definition |
 | Marketing | Each page sounds like a different company. | Brand voice |
+| Game development | You can't recreate the level that had the bug. | Seeded generation |
 
 ## Something is missing
 
