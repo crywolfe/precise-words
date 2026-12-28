@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Finds the professional term for a vague request, rewrites the request, then does the work.",
   "author": { "name": "Gerry Wolfe", "url": "https://gerrywolfe.com" },
+  "license": "MIT",
   "homepage": "https://gerrywolfe.com/precise-words/",
   "repository": "https://github.com/crywolfe/precise-words"
 }

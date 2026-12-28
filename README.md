@@ -71,4 +71,8 @@ A precise clause name does not make a clause enforceable. Have a lawyer review l
 
 [Say This](https://saythis.dev/) teaches phrases for coding agents. It gave me the idea of testing each term with and without the phrase, and of saying when to skip one.
 
+## License
+
+[MIT](LICENSE). You can use, change and share this, as long as you keep the copyright notice.
+
 Made by [Gerry Wolfe](https://gerrywolfe.com).
