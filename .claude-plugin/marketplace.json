@@ -1,0 +1,12 @@
+{
+  "name": "precise-words",
+  "description": "The precise-words skill for Claude.",
+  "owner": { "name": "Gerry Wolfe" },
+  "plugins": [
+    {
+      "name": "precise-words",
+      "source": "./",
+      "description": "Finds the professional term for a vague request, rewrites the request, then does the work."
+    }
+  ]
+}

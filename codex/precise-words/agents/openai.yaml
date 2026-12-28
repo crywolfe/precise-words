@@ -1,0 +1,9 @@
+interface:
+  display_name: "Precise words"
+  short_description: "Find the professional term for a vague request, then do the work"
+  brand_color: "#5B1747"
+  default_prompt: "Use $precise-words to rewrite this request and then do it: "
+
+policy:
+  # Runs only when called. Set to true to let Codex choose it on its own.
+  allow_implicit_invocation: false
