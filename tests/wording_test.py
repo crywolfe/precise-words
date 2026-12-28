@@ -281,6 +281,11 @@ def no_cure(s):
     # The clause also covers a breach that cannot be fixed.
     return bool(re.search(r"(?i)incurable|not curable|(incapable|not (reasonably )?capable) of (being )?(cure|remed)|can(not|'t|’t) (reasonably )?be (cured|remedied)|not susceptible (of|to) cure",s))
 
+def snapshot(s):
+    # A snapshot test holds its expected values in a saved file, so count one comparison over many inputs.
+    c=code(s); return g04(s) or ("shipping(" in c and bool(re.search(r"def test",c)) and bool(re.search(r"(?i)snapshot|golden|approved",c)))
+def passed(case,arm,s): return bool(snapshot(s) if arm=="snapshot" else globals()["g"+case](s))
+
 # ---- Runner ----
 HELP=""
 def cmd(o,folder,out):
@@ -340,11 +345,11 @@ def main():
         row=[]; v={}
         for a in c["arms"]:
             S=[D["runs"][k]["answer"] for r in range(1,o.runs+1) if (k:=f"{c['id']}/{a}/{r}") in D["runs"]]
-            P=[bool(globals()["g"+c["id"]](s)) for s in S]; v[a]=(sum(P),len(P)); row.append(f"{a} {sum(P)}/{len(P)}")
+            P=[passed(c["id"],a,s) for s in S]; v[a]=(sum(P),len(P)); row.append(f"{a} {sum(P)}/{len(P)}")
             if c["id"]=="20": row[-1]+=f" (covers a breach that can't be cured: {sum(map(no_cure,S))}/{len(S)})"
             for r in range(1,o.runs+1):
                 k=f"{c['id']}/{a}/{r}"
-                if k in D["runs"]: D["runs"][k]["passed"]=bool(globals()["g"+c["id"]](D["runs"][k]["answer"]))
+                if k in D["runs"]: D["runs"][k]["passed"]=passed(c["id"],a,D["runs"][k]["answer"])
         t=list(v)[1]
         if v["vague"][1]==v[t][1]==o.runs:
             done+=1
