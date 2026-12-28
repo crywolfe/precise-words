@@ -1,6 +1,6 @@
 {
   "name": "precise-words",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Finds the professional term for a vague request, rewrites the request, then does the work.",
   "author": { "name": "Gerry Wolfe", "url": "https://gerrywolfe.com" },
   "license": "MIT",

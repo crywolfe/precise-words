@@ -8,7 +8,7 @@ Use this file when a request is vague and the field is unclear, or when the pers
 | --- | --- | --- |
 | Legal drafting | One breach ends the deal with no warning. | Notice and cure period |
 | Testing and debugging | No test records what the code does today. | Snapshot test |
-| Writing | The request is on page three. | Bottom line up front |
+| Writing | The reader has to hunt for what you want. | Bottom line up front |
 | Charts | The reader can't find the main result. | Takeaway title |
 | Design | Nothing on the page stands out. | Focal point |
 | Agentic AI | The agent says it is done without checking. | Verification step |
